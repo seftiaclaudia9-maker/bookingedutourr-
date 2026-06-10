@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orangutan Haven - Portal Edu Tour</title>
+    <link rel="stylesheet" href="bookingedutourr.css"
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section id="login-page" class="auth-wrapper">
+        <img src="background.jpeg" class="bg-image" alt="Background">
+        <div class="login-card">
+            <div class="login-header">
+                <div class="logo">Orangutan<span>Haven</span></div>
+                <p>Silakan login untuk mengakses layanan kami</p>
+            </div>
+            <form action="#home">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Username" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="btn-login">Login</button>
+            </form>
+        </div>
+    </section>
+
+    <div id="main-content">
+        
+        <nav class="navbar">
+            <div class="logo">Orangutan<span>Haven</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#contact">Contact Admin</a></li>
+                <li><a href="#booking">Booking Tour</a></li>
+                <li><a href="#login-page" class="logout"><i class="fas fa-sign-out-alt"></i></a></li>
+            </ul>
+        </nav>
+
+        <section id="home" class="page-section">
+            <div class="container">
+                <div class="hero-banner">
+                    <h1>Mengenal Orangutan Haven</h1>
+                    <p>Rumah bagi orangutan yang tidak dapat dilepasliarkan, menggabungkan kesejahteraan satwa dengan inovasi energi terbarukan.</p>
+                </div>
+                <div class="content-grid">
+                    <div class="card">
+                        <h3>Konservasi Berkelanjutan</h3>
+                        <p>Fasilitas unik yang memberikan pulau-pulau semi-alami bagi orangutan Sumatera untuk hidup dengan martabat.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Edukasi Lingkungan</h3>
+                        <p>Mempelajari sistem energi matahari, hidro, dan pertanian organik yang diterapkan secara nyata di lapangan.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="page-section">
+            <div class="container">
+                <h2 class="section-title">Hubungi Admin</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <h4>WhatsApp Admin</h4>
+                        <p>+62 812-9943-6061</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email Resmi</h4>
+                        <p>admin@orangutanhaven.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Jam Operasional</h4>
+                        <p>Senin - Minggu: 09:00 - 16:00 WIB</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="page-section">
+            <div class="container">
+                <h2 class="section-title">Booking Edu Tour</h2>
+                <div class="booking-form-wrapper">
+                    <form>
+                        <div class="form-grid">
+                            <div class="field">
+                                <label>Pilih Paket</label>
+                                <select>
+                                    <option>Standard Tour (Edukasi Flora & Fauna)</option>
+                                    <option>Eco-Technology Tour (Energi Terbarukan)</option>
+                                    <option>Full Experience (All Access)</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label>Tanggal Kedatangan</label>
+                                <input type="date">
+                            </div>
+                            <div class="field">
+                                <label>Jumlah Orang</label>
+                                <input type="number" min="1" value="1">
+                            </div>
+                        </div>
+                        <button type="button" class="btn-submit" onclick="alert('Booking berhasil diproses!')">Pesan Sekarang</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p
